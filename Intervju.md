@@ -106,3 +106,111 @@ bilo ko sa e-mail adresom?
 50.Da li će korisnik imati pregled vlastitog profila?
 
 Unaprijed se zahvaljujem na izdvojenom vremenu i odgovorima koji će nam znatno olakšati izradu projekta.
+
+
+Poštovana,
+
+u nastavku slijede odgovori na Vaša pitanja: 
+
+1. Aplikacija treba da podržava bosanski i engleski jezik. Bosanski jezik je preferirani.
+
+2. Aplikacija neka se zove BaNavljač, a potrebno je ostaviti funkcionalnost da se može ubaciti logo naknadno. 
+
+3. Potrebno je da boje nisu agresivne za nekog ko će koristiti dugo aplikaciju.
+
+4. Korisnici su: "Administrator", "Ponuđač usluge i korisnik usluge"
+
+5. Da. Tada on postaje "Ponuđač usluge i korisnik usluge".
+
+6. Da.
+
+7. Da.
+
+8. Da.
+
+9. Korisnik unosi ime, prezime, email, username, password, datum rođenja, stepen obrazovanja, broj lične karte.
+
+10. Da.
+
+11. Mogu se registrovati osobe sa ličnom kartom, odnosno, sa minimalno 18 godina.
+
+12. Da.
+
+13. Da.
+
+14. Da.
+
+15. Da.
+
+16. Da.
+
+17. Da. 
+
+18. Da.
+
+19. Da.
+
+20. Da.
+
+21. Detalje o poslu upisuje poslodavac, a to je kompletan dokument koji se može čuvati kao tekst.
+
+22. Da.
+
+23. Da.
+
+24. Sve se ručno treba raditi. Dakle, ne. 
+
+25. Da.
+
+26. Da.
+
+27. Da.
+
+28. Poslovi.
+
+29. Da.
+
+30. Možete odlučiti o ovome kako želite. Bitno je da se držimo realnih podataka.
+
+31. U vidu tabela.
+
+32. Da.
+
+33. Da.
+
+34. Da.
+
+35. Samo na računarima.
+
+36. Korisnik treba postaviti sljedeće podatke: Naziv posla, kategorija posla, detaljni opis posla, visina plate
+
+37. Da.
+
+38. Ne. 
+
+39. Ne.
+
+40. Da.
+
+41. Da.
+
+42. Da.
+
+43. Ne.
+
+44. Ne.
+
+45. Da.
+
+46. Da. Može da upiše ključne riječi.
+
+47. Isključivo odabirom grada.
+
+48. Ne.
+
+49. Ne. 
+
+50. Da.
+
+Srdačan pozdrav,
+Tarik Sijerčić
